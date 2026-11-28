@@ -1,0 +1,18 @@
+\# TechStore - Catálogo y Simulador de Cotización
+
+
+
+Sitio web informativo y simulador interactivo de cotización para una tienda de tecnología, desarrollado de forma colaborativa aplicando flujo de trabajo con Git, GitHub, HTML5, CSS3 y JavaScript fundamental.
+
+
+
+\## Equipo de Desarrollo
+
+
+
+| Nombre Completo | Rol Asignado | Usuario de GitHub |
+
+| :--- | :--- | :--- |
+
+| Matías Galarza | Integrante 3 - Estilos Responsivos y Componentes CSS | @MatiasGalarza0 |
+
