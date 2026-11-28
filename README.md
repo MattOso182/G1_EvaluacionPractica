@@ -10,9 +10,9 @@ Sitio web informativo y simulador interactivo de cotización para una tienda de 
 
 
 
-| Nombre Completo | Rol Asignado | Usuario de GitHub |
+|Nombre Completo|Rol Asignado|Usuario de GitHub|
+|-|-|-|
+|Matias Miguel Galarza Alvaro|Integrante 3 - Estilos Responsivos y Componentes CSS|@MatiasGalarza0|
 
-| :--- | :--- | :--- |
 
-| Matías Galarza | Integrante 3 - Estilos Responsivos y Componentes CSS | @MatiasGalarza0 |
 
