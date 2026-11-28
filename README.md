@@ -1,4 +1,4 @@
-\# TechStore - Catálogo y Simulador de Cotización
+# TechStore - Catálogo y Simulador de Cotización
 
 
 
@@ -6,7 +6,7 @@ Sitio web informativo y simulador interactivo de cotización para una tienda de 
 
 
 
-\## Equipo de Desarrollo
+## Equipo de Desarrollo
 
 
 
