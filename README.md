@@ -7,3 +7,4 @@ Sitio web informativo y simulador interactivo de cotización para una tienda de 
 | Nombre Completo | Rol Asignado | Usuario de GitHub |
 | :--- | :--- | :--- |
 | Matias Miguel Galarza Alvaro | Integrante 3 - Estilos Responsivos y Componentes CSS | @MatiasGalarza0 |
+| Mateo Felipe Aymacaña Osorio | Integrante 1 - Líder y Arquitectura HTML | @MattOso182 |
